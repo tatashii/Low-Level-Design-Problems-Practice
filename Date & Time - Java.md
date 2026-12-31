@@ -1,5 +1,4 @@
 
-```markdown
 # Java Date & Time API 
 
 A concise reference guide covering the core Java Date & Time API concepts used when building the pricing logic for a Parking Lot Low-Level Design (LLD) system.
@@ -165,4 +164,4 @@ long roundedMinutes = (seconds + 29) / 60;
 5. Watch pattern casing in `DateTimeFormatter`: `MM` is month, `mm` is minutes.
 6. Use integer arithmetic (`(seconds + 59) / 60` or `(seconds + 29) / 60`) to round billable parking minutes.
 
-```
+
